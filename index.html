@@ -1,0 +1,57 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>나만의 AI 학습 코치 만들기</title>
+<meta name="description" content="국립부경대학교 재학생 AI 특강 실습 자료 — PRD로 만드는 Gemini 학습 조교">
+<link rel="stylesheet" href="assets/fonts/pretendard.css">
+<link rel="stylesheet" href="assets/style.css">
+</head>
+<body>
+<nav class="topnav" aria-label="실습 자료">
+  <div class="inner">
+    <a class="home" href="index.html" aria-current="page">부경대 실습</a>
+    <a href="prd.html">1. PRD</a>
+    <a href="skill.html">2. 스킬</a>
+    <a href="flows.html">3. 수업 공지 비서</a>
+    <a href="auto.html">Studio 대안</a>
+    <a href="more.html">시연·정리</a>
+  </div>
+</nav>
+<main class="wrap">
+  <div class="eyebrow">국립부경대학교 재학생 대상 AI 특강 · 2026년 12월 21일</div>
+  <h1>나만의 AI 학습 코치 만들기</h1>
+  <p class="lead">프롬프트를 넘어 에이전트로. 설계서(PRD) 하나를 스킬과 에이전트로 옮겨, 내 공부를 돕는 AI 학습 코치를 만든다.</p>
+
+  <div class="grid c3" style="margin-bottom:12px">
+    <div class="card step-card"><div class="tag">STEP 1 · 20분</div><div class="t">PRD 작성</div><p class="d">AI 인터뷰로 학습 조교 설계서 8개 항목 채우기</p></div>
+    <div class="card step-card"><div class="tag">STEP 2 · 30분</div><div class="t">학습 조교 스킬</div><p class="d">PRD → 지시문 → Gemini 스킬, 내 강의자료 연결</p></div>
+    <div class="card step-card"><div class="tag">STEP 3 · 30분</div><div class="t">수업 공지 비서</div><p class="d">메일을 보고 판단해 시트에 기록하는 Studio 에이전트</p></div>
+  </div>
+
+  <div class="callout"><b>실습 환경</b> 노트북 + <b>만 18세 이상 개인 Google 계정</b>(학교 계정 아님)으로 <a href="https://gemini.google.com" target="_blank" rel="noopener">gemini.google.com</a> 로그인. Gemini 활동 기록 보관(Keep Activity)이 켜져 있어야 함.</div>
+
+  <h2 id="before">수업 전에 미리 해 두기</h2>
+  <ul class="checks" data-checks="pknu-before">
+    <li><label><input type="checkbox"><span>개인 Google 계정으로 gemini.google.com에 로그인했는가?</span></label></li>
+    <li><label><input type="checkbox"><span>Gemini 설정에서 활동 기록이 켜져 있는가?</span></label></li>
+    <li><label><input type="checkbox"><span><a href="https://workspace.google.com/experiments" target="_blank" rel="noopener">Workspace 실험 기능</a>에 가입했는가? (STEP 3 Studio용 · <a href="flows.html#exp">자세히</a>)</span></label></li>
+    <li><label><input type="checkbox"><span>공부 중인 과목의 강의자료 PDF 1~3개를 준비했는가? (선택)</span></label></li>
+  </ul>
+  <p class="progress-line" data-checks-out="pknu-before"></p>
+  <p class="note">실험 기능에서 한 번 나가면 다시 가입할 수 없음. 일부 기능은 계정 언어가 English일 때만 보일 수 있음.</p>
+
+  <div class="grid c2 hub" style="margin-top:20px">
+    <a class="card" href="prd.html"><div class="k">STEP 1</div><div class="t">학습 조교 PRD 워크시트</div><p class="d">AI 인터뷰 프롬프트, PRD 바로 작성, 완성 예시, 체크리스트</p><span class="go">열기 →</span></a>
+    <a class="card" href="skill.html"><div class="k">STEP 2</div><div class="t">PRD → 학습 조교 스킬</div><p class="d">지시문 변환 프롬프트, 스킬 만드는 법, 테스트 질문</p><span class="go">열기 →</span></a>
+    <a class="card" href="flows.html"><div class="k">STEP 3</div><div class="t">판단형 에이전트 「수업 공지 비서」</div><p class="d">실험 기능 가입, 테스트 메일, 블록 순서와 프롬프트, 검증 체크리스트</p><span class="go">열기 →</span></a>
+    <a class="card" href="more.html"><div class="k">시연 · 정리</div><div class="t">같은 설계, 다른 실행 환경</div><p class="d">새 Gemini 에이전트 · 작업(Task) · AI Studio 학습 앱 시연, 에이전트 사다리, 검증과 한계</p><span class="go">열기 →</span></a>
+  </div>
+  <p class="note">Studio가 안 열리면 → <a href="auto.html">Studio 대안</a> (예약 작업 · 캘린더)</p>
+
+  <footer class="site">나만의 AI 학습 코치 만들기 · 윤명희(Lena) · 에세이 · 기능과 메뉴 위치는 2026년 12월 기준</footer>
+</main>
+<script src="assets/app.js"></script>
+</body>
+</html>
